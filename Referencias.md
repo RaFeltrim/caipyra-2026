@@ -44,6 +44,7 @@ Este documento reúne todos os links úteis, materiais de estudo, documentaçõe
 - **Imagem Relacionada**: `1000723794.jpg` (Encerramento e sessão de Q&A).
 
 ### Palestra 7 - Reticulum Network
+- **Slides do palestrante**: "Seu app precisa memo da Internet" (Fabricio Campos Zuardi) — material do autor, não redistribuído neste repositório; ver links oficiais abaixo.
 - **Reticulum Network**: [reticulum.network](https://reticulum.network) - Portal oficial da stack de redes descentralizadas.
 - **Meshchat**: [github.com/liamcottle/reticulum-meshchat](https://github.com/liamcottle/reticulum-meshchat) - Cliente de chat compatível.
 - **Sideband**: [github.com/markqvist/sideband](https://github.com/markqvist/sideband) - Cliente oficial para dispositivos móveis e desktops.
@@ -76,8 +77,3 @@ Este documento reúne todos os links úteis, materiais de estudo, documentaçõe
 - **urllib3**: [urllib3.readthedocs.io](https://urllib3.readthedocs.io/) - Biblioteca de resiliência e tratamento de retração exponencial (exponential backoff) para requisições HTTP em Python.
 - **Microsoft Credentials Support**: [trainingsupport.microsoft.com](https://trainingsupport.microsoft.com/) - Fórum para abertura de chamado sobre o exame AB-620.
 
----
-
-## 🖼️ Acervo de Fotos do Caipyra 2026 (Pasta Fotos/)
-- O repositório contém 14 fotos registradas no evento e organizadas no diretório [Fotos/](file:///c:/Users/Rafael%20Feltrim/Downloads/Caipyra%202026/Fotos).
-- As fotos capturam momentos do palco principal no Auditório Fernão (ICMC-USP), slides técnicos das tracks de processamento massivo com Dask e orquestração de Lakehouses, painéis de discussão e momentos de networking/encerramento.
